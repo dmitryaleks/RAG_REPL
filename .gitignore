@@ -1,0 +1,10 @@
+.venv/
+chroma_db/
+prompt_log.json
+embeddings_map.html
+
+# local corpus stays local — drop your own files into docs/
+docs/*
+!docs/.gitkeep
+__pycache__/
+*.pyc
